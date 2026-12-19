@@ -1,0 +1,26 @@
+Micromigos Privacy Policy
+Last updated 19 December 2026
+
+We do not collect personal information about you through Micromigos. The game sends us no player data. We do not track you, build profiles, sell your information or share it with advertisers. This applies to all players, including children.
+
+You can play solo entirely offline. You do not need an account, a real name or an email address. The game contains no ads, analytics tools or third-party crash reporting services.
+
+What stays on your device
+
+Micromigos saves your progress and volume setting on your device so you can pick up where you left off. Progress includes your slides, discoveries, nutrients, Plasmids, champion and badges. The game uses your device clock and a saved timestamp to work out when to award your next nutrient.
+
+The game keeps these saves until you clear its storage or uninstall it. On Android, open Settings, select Apps, then Micromigos, and choose Storage and Clear storage or Clear data. This erases your local progress and settings. We have no copy to recover. Any backups your device makes are managed through your device's backup settings.
+
+Optional multiplayer
+
+Micromigos uses Android's Internet permission for Plasmathon. If you host, find or join a room, devices communicate directly over the network. There is no central game server.
+
+When you search for rooms, the game broadcasts a request on your local network. Open rooms reply with the host's randomly assigned game name and the player count. Players searching for rooms can see the host's IP address. You can also connect directly to a host by entering their IP address.
+
+Devices use IP addresses to connect. The host receives your choice of champion and the list of microbes available to you so it can form teams. Players exchange temporary player IDs, randomly assigned names, team selections, game actions and scores to run the match and show results.
+
+The game closes the connection when you leave the room. It does not save IP addresses or player lists in your progress. Your champion, rewards and badges can remain in your local save. Use a trusted network and only join hosts you trust. To avoid this exchange, skip hosting, finding or joining rooms.
+
+Privacy questions
+
+To contact us about privacy, use the developer contact details on the Micromigos store listing.
