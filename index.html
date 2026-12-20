@@ -3,20 +3,44 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Migobot Games</title>
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      min-height: 100dvh;
-      display: grid;
-      place-items: center;
-      background: #150b1c;
-    }
-    img { width: min(512px, 90vw, 160vh); height: auto; }
-  </style>
+  <meta name="theme-color" content="#19031e">
+  <title>Migobot Games — Micromigos</title>
+  <meta name="description" content="fun ideas and game synthesis. Discover microscopic creatures, compete in micro sports and grow your collection in Micromigos by Migobot.">
+  <link rel="stylesheet" href="home.css">
 </head>
 <body>
-  <img src="assets/migobot-colour.svg" width="512" height="256" alt="Migobot Games">
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <img class="brand" src="assets/site/migobot.svg" width="512" height="256" alt="Migobot">
+      <h1 id="headline">fun ideas <span>and game</span> <span>synthesis</span></h1>
+    </section>
+    <section class="pond" aria-labelledby="game">
+      <h2 id="game"><img src="assets/site/micromigos.webp" width="2172" height="724" alt="Micromigos"></h2>
+      <p>Discover an ever-growing list of adorable microscopic creatures, compete against your friends in micro sports and complete your own microbe collection!</p>
+      <div class="stores">
+        <a href="https://play.google.com/store/apps/details?id=com.migobot.micromigos">
+          <svg aria-hidden="true" viewBox="0 0 32 34">
+            <path fill="#36d8ff" d="M2 1 18 17 2 33Q1 32 1 30V4Q1 2 2 1"/>
+            <path fill="#29df83" d="M2 1Q3 0 6 2L24 12 18 18Z"/>
+            <path fill="#ff4155" d="M2 33Q3 34 6 32L24 22 18 16Z"/>
+            <path fill="#ffcd18" d="M17 17 23 11.5 30 15.5Q32 17 30 18.5L23 22.5Z"/>
+          </svg>
+          Google Play
+        </a>
+        <a class="apple" role="link" aria-disabled="true" aria-label="App Store unavailable">
+          <svg aria-hidden="true" viewBox="0 0 32 36" fill="currentColor">
+            <path d="M16 8C16 4 19 1 24 0 24 4 21 8 16 8ZM29 12C24 15 24 23 31 25 29 30 26 35 23 35 21 35 19 33.5 16 33.5S12 35 9.5 35C6 35 1 26 1 19 1 12 5 8.5 10 8.5 12 8.5 15 10 16 10S21 8 23 8.5Q27 8.5 29 12Z"/>
+          </svg>
+          App Store
+        </a>
+      </div>
+    </section>
+    <section class="space" aria-labelledby="contact">
+      <div>
+        <h2 id="contact">migobot</h2>
+        <a href="mailto:migobotgames@gmail.com">migobotgames@gmail.com</a>
+      </div>
+    </section>
+  </main>
 </body>
 </html>
