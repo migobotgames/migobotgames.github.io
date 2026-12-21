@@ -185,3 +185,73 @@ h1 span { display: block }
 @media (min-aspect-ratio: 6/5) and (max-aspect-ratio: 163/100) {
   .pond p { width: 29%; top: 46% }
 }
+
+/* Keep the screenshots between the description and store links. */
+.pond p { top: 41%; font-size: min(2vw, 3dvh) }
+.gallery {
+  position: absolute;
+  top: 63%;
+  left: calc(50% + var(--frame) * .226);
+  transform: translate(-50%, -50%);
+  height: min(17dvh, 14vw);
+  aspect-ratio: 9/16;
+  perspective: 55dvh;
+}
+.pond button {
+  position: absolute;
+  border: none;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.gallery button {
+  inset: 0;
+  z-index: calc(3 - var(--depth));
+  transform: translateX(calc(76% * var(--offset))) translateZ(calc(-7dvh * var(--depth))) rotateY(calc(-23deg * var(--offset)));
+  transition: transform .45s ease, filter .45s, z-index .45s;
+  filter: brightness(calc(1 - .14 * var(--depth)));
+  cursor: zoom-in;
+}
+.gallery img, dialog img {
+  border-radius: 9% / 5%;
+  box-shadow: 0 0 0 1px #adffffaa, 0 4px 12px #00122daa;
+}
+.gallery button:is(:hover, :focus-visible) { filter: brightness(1.15) }
+html:has(dialog[open]) { overflow: hidden }
+.pond dialog {
+  border: none;
+  padding: 0;
+  background: transparent;
+  overflow: visible;
+  width: min(92vw, 51dvh);
+}
+.pond dialog::backdrop { background: #020b20dc; backdrop-filter: blur(6px) }
+.pond dialog[open] { animation: enlarge .25s ease-out }
+@keyframes enlarge { from { transform: scale(.2); opacity: .4 } }
+.pond dialog button {
+  color: white;
+  background: #04132dcc;
+  border-radius: 50%;
+  font: 34px/44px sans-serif;
+  width: 44px;
+  right: -3%;
+  top: calc(50% - 22px);
+}
+.pond dialog button:first-of-type { top: -2% }
+.pond dialog button:nth-of-type(2) { left: -3% }
+@media (min-aspect-ratio: 163/100) {
+  .gallery { left: calc(54% + 30.5dvh) }
+}
+@media (max-aspect-ratio: 6/5) {
+  .pond p { top: 43%; font-size: min(2.5vw, 3dvh) }
+  .gallery { left: 78%; height: min(17dvh, 17vw); top: 65% }
+}
+@media (max-aspect-ratio: 7/10) {
+  .pond p { top: 59%; font-size: min(4.35vw, 2.35dvh); width: min(88vw, 54dvh) }
+  .gallery { left: 50%; top: 74%; height: 13dvh }
+  .stores { top: 90% }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gallery button { transition: none }
+  .pond dialog[open] { animation: none }
+}
